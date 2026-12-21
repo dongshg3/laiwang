@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fffaf4">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="有来有往，给微信聊天、自然开场、个人展示与约会安排的一点具体灵感。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; connect-src 'none'; object-src 'none'; form-action 'none'; base-uri 'none'">
+<title>有来有往 · 恋爱工作台</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="touch.png">
+<link rel="stylesheet" href="style.css">
+<script src="content.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<header><div class="shell head">
+<a class="brand" href="#chat" aria-label="有来有往首页"><img src="mark.svg" alt="" width="43" height="43"><strong>有来有往</strong></a>
+<nav id="nav" aria-label="主要功能"></nav>
+<div class="tools">
+<button data-act="favorites" class="soft" id="favs"><i data-icon="star"></i>收藏夹<span id="count"></span></button>
+<button data-act="skills" class="soft"><i data-icon="boxes"></i>技能库</button>
+</div></div></header>
+<main class="shell">
+<div class="banner">
+<div class="bannertext">
+<div class="kicker"><b></b><span id="kicker">狗头军师</span></div>
+<h1 id="title"></h1>
+<p id="lead"></p>
+</div>
+<svg class="swoop" viewBox="0 0 218 88" aria-hidden="true"><path d="M1 67C31 81 70 70 78 46C88 13 54 18 59 42C65 68 139 77 179 28" stroke="#ef9b6b" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 7" fill="none"/><path d="M172 18C161 7 178 -3 185 9C196 -2 209 13 194 20L181 25Z" fill="#fd8165"/></svg>
+<img class="heroimg" src="advisor.png" alt="手摇羽扇、捧着手机的柴犬军师" width="1968" height="802">
+</div>
+<div id="space"></div>
+<footer><button data-act="privacy"><i data-icon="shield"></i>本地处理与隐私</button><span>·</span><button data-act="sources">灵感与来源<i data-icon="out"></i></button><span>·</span><button data-act="reset">清空本次输入</button></footer>
+</main>
+<dialog id="modal" aria-labelledby="modal-title"><div class="modhead"><h2 id="modal-title"></h2><button class="icon" aria-label="关闭" data-act="close"><i data-icon="x"></i></button></div><div id="body"></div></dialog>
+<div id="notice" role="status" aria-live="polite"></div>
+<noscript>请在浏览器中开启 JavaScript 后使用。页面在本机生成内容。</noscript>
+</body></html>

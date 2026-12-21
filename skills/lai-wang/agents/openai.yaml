@@ -1,0 +1,4 @@
+interface:
+  display_name: "有来有往 · 微信恋爱军师"
+  short_description: "从微信截图和真实细节写开场与回复，帮你排照片、安排见面或表达心意"
+  default_prompt: "用 $lai-wang 看这段微信对话，先给我一句自然的回复，再说下一步怎么接。"
